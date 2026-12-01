@@ -30,7 +30,7 @@
     "postgres": "^3.4.7",
     "rate-limiter-flexible": "^7.1.1",
     "resend": "^4.6.0",
-    "ws": "^8.18.3",
+    "ws": "^8.21.0",
     "zod": "^4.6.6"
   },
   "devDependencies": {
