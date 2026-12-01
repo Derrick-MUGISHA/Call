@@ -18,7 +18,7 @@
     "@hono/zod-validator": "^0.7.0",
     "@t3-oss/env-core": "^0.13.8",
     "@types/ws": "^8.18.1",
-    "axios": "^1.10.0",
+    "axios": "^1.20.0",
     "better-auth": "^1.2.9",
     "dotenv": "^16.5.0",
     "drizzle-orm": "^0.44.2",
